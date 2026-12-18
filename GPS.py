@@ -6,6 +6,7 @@ import folium #On myös muita karttakirjastoja
 import matplotlib.pyplot as plt
 from scipy.signal import butter,filtfilt
 
+# Streamlit komento: streamlit run https://raw.githubusercontent.com/Jermu0/Soveltava-Ma-ja-Fy-Ohjelmoinnissa-2026-Syksy/refs/heads/main/GPS.py
 
 #Laskettavat objektit:
 
