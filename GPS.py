@@ -75,7 +75,7 @@ faskel = np.round(askeleet)
 #Kokonaismatka
 
 from math import radians, cos, sin, asin, sqrt
-df = pd.read_csv('./Data/GPS_data.csv')
+df = pd.read_csv('https://raw.githubusercontent.com/Jermu0/Soveltava-Ma-ja-Fy-Ohjelmoinnissa-2026-Syksy/refs/heads/main/Data/GPS_data.csv')
 
 def haversine(lon1, lat1, lon2, lat2):
     lon1, lat1, lon2, lat2 = map(radians, [lon1, lat1, lon2, lat2])
@@ -182,7 +182,7 @@ askeleet = time_interval * f_max
 askel = np.round(askeleet)
 
 st.title('Karttakuva')
-df = pd.read_csv('./Data/GPS_data.csv')
+df = pd.read_csv('https://raw.githubusercontent.com/Jermu0/Soveltava-Ma-ja-Fy-Ohjelmoinnissa-2026-Syksy/refs/heads/main/Data/GPS_data.csv')
 
 #Rajoitetaan epätarkkaa dataa pois
 df = df[df['Horizontal Accuracy (m)'] < 6]
