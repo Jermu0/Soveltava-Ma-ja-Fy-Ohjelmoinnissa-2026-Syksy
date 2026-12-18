@@ -10,7 +10,7 @@ from scipy.signal import butter,filtfilt
 #Laskettavat objektit:
 
 # Askeleiden määrä suodatuksen mukaan
-df = pd.read_csv('./Data/Askeldata.csv')
+df = pd.read_csv('https://raw.githubusercontent.com/Jermu0/Soveltava-Ma-ja-Fy-Ohjelmoinnissa-2026-Syksy/refs/heads/main/Data/AskelData.csv')
 
 def butter_lowpass_filter(data, cutoff, fs, nyq, order):
     normal_cutoff = cutoff / nyq
@@ -51,7 +51,7 @@ askel= int(askel/2)
 
 # Askeleiden määrä Fourier-muunoksen mukaan
 
-df = pd.read_csv('./Data/AskelData.csv')
+df = pd.read_csv('https://raw.githubusercontent.com/Jermu0/Soveltava-Ma-ja-Fy-Ohjelmoinnissa-2026-Syksy/refs/heads/main/Data/AskelData.csv')
 s = df['Linear Acceleration y (m/s^2)']
 
 # aika
@@ -123,7 +123,7 @@ st.write(f"Askelpituus on {askelpituus} cm")
 
 st.title('Suodaten kiihtyvyysdatan y-komponentti')
 
-df = pd.read_csv('./Data/AskelData.csv')
+df = pd.read_csv('https://raw.githubusercontent.com/Jermu0/Soveltava-Ma-ja-Fy-Ohjelmoinnissa-2026-Syksy/refs/heads/main/Data/AskelData.csv')
 def butter_lowpass_filter(data, cutoff, fs, nyq, order):
     normal_cutoff = cutoff / nyq
     # Get the filter coefficients
